@@ -1,0 +1,6 @@
+*.json
+*.lock
+/.env
+templates/
+/test.php
+vendor/
