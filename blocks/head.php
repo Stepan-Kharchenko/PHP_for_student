@@ -2,7 +2,7 @@
 <html>
     <head>
         <meta charset="UTF-8">
-        <link rel="stylesheet" href="/style.css">
+        <link rel="stylesheet" href="/studentproject/style.css">
         <title><?php echo $title ?? "Title"; ?></title>
     </head>
     <body style="background-color: green;">

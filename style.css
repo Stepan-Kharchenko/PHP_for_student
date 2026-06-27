@@ -30,7 +30,8 @@ main{
     margin: 15px;
   }
     input[type="text"],
-    input[type="email"] {
+    input[type="email"],
+    input[type="password"] {
       background-color: green;
       color: black;
       border: red solid 2px;

@@ -25,7 +25,7 @@ namespace SQL{
         ];
     try {
         $pdo = new \PDO($dsn,$user,$password,$options);
-        echo "Подключено\n";
+        //echo "Подключено\n";
     } catch (\PDOException $e) {
         $pdo = new ExceptPDO();
         echo $e->getMessage();
